@@ -42,7 +42,7 @@
 ## Commit Hygiene
 - You must commit proactively at meaningful working checkpoints.
 - You must amend or squash repeated small commits for the same feature, including one-line fixes, follow-up tweaks, and corrections.
-- You must increase the version with the commits and include the new version in the commit message, If the app uses versioning.
+- Change versions only when preparing a merge or deployment, unless the user explicitly requests a version change. Do not bump versions during ordinary implementation, checkpoint commits, or follow-up fixes. At merge/deployment preparation, choose one appropriate version change for the complete pending scope; reuse that version if the same changes are later deployed. Include the version in the commit message only when that commit changes version metadata.
 - Use a **patch** bump for small, self-contained, low-risk changes, including minor UI adjustments, narrow fixes, documentation, formatting, and metadata changes. Use a **minor** bump for substantial product work such as new capabilities, materially changed workflows, API or contract changes, schema or architecture changes, and broad refactors.
 - You must keep final history as clean logical commits, not one huge commit or noisy micro-commits.
 - Never push, force-push, create a PR | PL, merge, or perform another remote Git action without first telling the user and receiving explicit confirmation.
