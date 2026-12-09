@@ -17,5 +17,5 @@
 - Run `python -m compileall egormity_packages/egormity_git_tools` after Python code changes, then remove generated cache files.
 
 ## Versioning
-- Update `egormity_packages/egormity_git_tools/version.py` when user-visible CLI behavior changes.
+- Update `egormity_packages/egormity_git_tools/version.py` only when preparing a merge or deployment of changed CLI behavior, or when the user explicitly requests a version change. Ordinary implementation commits keep the current version.
 - Use simple semantic versions while this project is local: `MAJOR.MINOR.PATCH`.
